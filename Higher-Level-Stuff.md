@@ -32,3 +32,18 @@ add(1, 2)  // Call the "add" function with the arguments 1 and 2.
 //This will print the result of 1 + 2, which is 3.
 ```
 In this example, the add function is defined to take two parameters, x and y, and to perform the addition of these two values. The result of the addition is then stored in a local variable named result and printed using the GF_WRITE function. The add function is then called, with the arguments 1 and 2, which will print the result of 1 + 2, which is 3.
+
+# Collections
+Grund supports two types of collections: lists and dictionaries. A list is an ordered collection of values, where each value can be accessed by its position in the list. A dictionary is a collection of key-value pairs, where each value can be accessed by its corresponding key.
+
+## Lists
+A list in Grund is declared using the list non-terminal, which is defined as a sequence of expressions enclosed in square brackets. Here is an example of a list declaration and access in Grund:
+```rust
+// This example shows how to declare and access a list in Grund.
+
+numbers = [1, 2, 3, 4, 5]  // Declare a list named "numbers" and assign some values to it.
+GF_WRITE(numbers[0])  // Print the first element of the list.
+GF_WRITE(numbers[2])  // Print the third element of the list.
+GF_WRITE(numbers[4])  // Print the fifth element of the list.
+```
+In this example, the numbers list is declared and initialized with five values. The first, third, and fifth elements of the list are then accessed and printed using the GF_WRITE function. In Grund, list indexes start at 0, so the first element of the list is accessed using the index 0, the second element is accessed using the index 1, and so on.
