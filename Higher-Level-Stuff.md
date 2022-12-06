@@ -81,7 +81,7 @@ END  // End the if statement.
 ```
 In this example, the if statement compares the values of the x, y, and z variables, and depending on the values of these variables, different messages are printed. If the value of x is greater than the value of y, the message "x is greater than y" is printed. If the value of x is not greater than the value of y, but is greater than the value of z, the message "x is greater than z" is printed. Otherwise, if the value of
 
-#Here is an example Grund program that uses many of the features we have discussed so far
+# Here is an example Grund program that uses many of the features we have discussed so far
 ```rust
 // This example program uses a variety of Grund language features,
 // including if statements, while loops, for loops, and functions.
