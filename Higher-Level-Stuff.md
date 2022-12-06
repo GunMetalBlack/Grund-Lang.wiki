@@ -90,19 +90,19 @@ In this example, the if statement compares the values of the x, y, and z variabl
 FUNK fizzbuzz(n):
   // If the value of n is divisible by both 3 and 5,
   IF n % 3 == 0 AND n % 5 == 0:
-    GF_WRITE("FizzBuzz")  // print "FizzBuzz".
+    GF_WRITE_LN("FizzBuzz")  // print "FizzBuzz".
   // Otherwise, if the value of n is divisible by 3,
   END
   ELSE IF n % 3 == 0:
-    GF_WRITE("Fizz")  // print "Fizz".
+    GF_WRITE_LN("Fizz")  // print "Fizz".
   // Otherwise, if the value of n is divisible by 5,
   END
   ELSE IF n % 5 == 0:
-    GF_WRITE("Buzz")  // print "Buzz".
+    GF_WRITE_LN("Buzz")  // print "Buzz".
   // Otherwise, if none of the previous conditions are true,
   END
   ELSE:
-    GF_WRITE(n)  // print the value of n.
+    GF_WRITE_LN(n)  // print the value of n.
   // End the if statement.
   END
 END  // End the function definition.
