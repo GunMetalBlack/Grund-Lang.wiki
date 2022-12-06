@@ -1,0 +1,54 @@
+#Here is some documentation for the built-in functions in Grund:
+## GF_WRITE_INLINE
+The GF_WRITE_INLINE function takes a variable number of arguments, which can be any combination of strings, numbers, booleans, null values, or lists. It prints each argument to the console on the same line, separated by spaces, and then prints a newline character at the end.
+```rust
+GF_WRITE_LN("Hello, world!");
+// Prints: Hello, world!
+
+GF_WRITE_LN("The answer is", 42);
+// Prints: The answer is 42
+
+GF_WRITE_LN(true, [1, 2, 3]);
+// Prints: true [1, 2, 3]
+```
+## GF_WRITE
+The GF_WRITE function is similar to GF_WRITE_INLINE, but it does not print a newline character at the end.
+```rust
+GF_WRITE("Hello, world!");
+// Prints: Hello, world!
+
+GF_WRITE("The answer is", 42);
+// Prints: The answer is 42
+
+GF_WRITE(true, [1, 2, 3]);
+// Prints: true [1, 2, 3]
+```
+## GF_INPUT
+The GF_WRITE_INPUT function reads a line of text from the console and returns it as a string. If an "INT" or "FLOAT" argument is provided, the function will try to parse the input as a integer or floating-point number, respectively.
+```rust 
+GF_WRITE_INPUT();
+// Prompts the user for input and returns the input as a string.
+
+GF_WRITE_INPUT("INT");
+// Prompts the user for input, tries to parse it as an integer, and returns the integer.
+
+GF_WRITE_INPUT("FLOAT");
+// Prompts the user for input, tries to parse it as a floating-point number, and returns the number.
+```
+## GF_KEY
+The GF_GET_KEY function checks if a key has been pressed on the console. If a key has been pressed, it returns the character that was pressed as a string. If no key has been pressed, it returns null.
+```rust
+GF_GET_KEY();
+// If a key has been pressed, returns the character that was pressed as a string.
+// If no key has been pressed, returns null.
+```
+## GF_INDEX_CHAR
+The GF_INDEX_CHAR function takes two arguments: a string and an integer. It returns the character at the specified index in the string.
+```rust
+GF_INDEX_CHAR("hello", 1);
+// Returns "e".
+
+GF_INDEX_CHAR("hello", 5);
+// Returns "o".
+```
+If the specified index is out of range (i.e. less than 0 or greater than or equal to the length of the string), the function will
