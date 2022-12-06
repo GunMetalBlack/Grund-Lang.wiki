@@ -80,3 +80,34 @@ ELSE:  // Otherwise, if none of the previous conditions are true,
 END  // End the if statement.
 ```
 In this example, the if statement compares the values of the x, y, and z variables, and depending on the values of these variables, different messages are printed. If the value of x is greater than the value of y, the message "x is greater than y" is printed. If the value of x is not greater than the value of y, but is greater than the value of z, the message "x is greater than z" is printed. Otherwise, if the value of
+
+#Here is an example Grund program that uses many of the features we have discussed so far
+```rust
+// This example program uses a variety of Grund language features,
+// including if statements, while loops, for loops, and functions.
+
+// Define a function named "fizzbuzz" that takes a single parameter, "n".
+FUNK fizzbuzz(n):
+  // If the value of n is divisible by both 3 and 5,
+  IF n % 3 == 0 AND n % 5 == 0:
+    GF_WRITE("FizzBuzz")  // print "FizzBuzz".
+  // Otherwise, if the value of n is divisible by 3,
+  ELIF n % 3 == 0:
+    GF_WRITE("Fizz")  // print "Fizz".
+  // Otherwise, if the value of n is divisible by 5,
+  ELIF n % 5 == 0:
+    GF_WRITE("Buzz")  // print "Buzz".
+  // Otherwise, if none of the previous conditions are true,
+  ELSE:
+    GF_WRITE(n)  // print the value of n.
+  // End the if statement.
+END  // End the function definition.
+
+// Call the "fizzbuzz" function for the numbers 1 through 100.
+i = 1
+WHILE i <= 100:  // While the value of i is less than or equal to 100,
+  fizzbuzz(i)  // call the "fizzbuzz" function with the argument i.
+  i++  // Increment the value of i.
+END  // End the while loop.
+```
+This program defines a function named fizzbuzz that takes a single parameter, n, and uses an if statement to determine whether the value of n is divisible by 3, 5, or both, and prints the
