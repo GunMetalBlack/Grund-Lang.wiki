@@ -1,0 +1,34 @@
+# While Loops
+A while loop is a control structure that allows a program to repeatedly execute a block of code as long as a given condition is true. This is useful for performing operations on collections of data, such as iterating over a list or dictionary, or for implementing algorithms that require repeated execution of a certain set of instructions.
+
+In Grund, while loops are defined using the WHILE keyword, followed by a condition and a block of code to be executed. The block of code will be executed repeatedly until the condition evaluates to false. Here is an example of a while loop in Grund:
+```rust
+// This example shows how to use a while loop to print the numbers from 1 to 10.
+
+i = 1  // Initialize the loop counter.
+
+WHILE i <= 10:  // The loop will continue as long as i is less than or equal to 10.
+  GF_WRITE(i)  // Print the current value of i.
+  i++  // Increment the loop counter.
+END
+// When the loop finishes, i will be 11 and the condition will evaluate to false,
+// so the loop will terminate.
+```
+
+In this example, the while loop will execute the code inside the block ten times, printing the numbers from 1 to 10. The loop counter i is initialized to 1, and the condition i <= 10 is checked at the beginning of each iteration. If the condition is true, the code inside the block will be executed, and then i will be incremented by 1. This process will continue until i reaches 11, at which point the condition will evaluate to false and the loop will terminate.
+
+# Functions
+A function is a self-contained block of code that performs a specific task. Functions are a fundamental building block of any programming language, as they allow developers to write modular and reusable code. Functions can be defined once and then called multiple times from different parts of a program, making it easy to organize and maintain complex codebases.
+
+In Grund, functions are defined using the FUNK keyword, followed by a function name and a list of parameters (if any). The body of the function is defined in a block of code that follows the parameters. Here is an example of a function definition in Grund:
+```rust
+// This example shows how to define and call a simple function in Grund.
+
+FUNK add(x, y):  // Define a function named "add" that takes two parameters, x and y.
+  result = x + y  // Perform the addition and store the result in a local variable.
+  GF_WRITE(result)  // Print the result.
+END
+add(1, 2)  // Call the "add" function with the arguments 1 and 2.
+//This will print the result of 1 + 2, which is 3.
+```
+In this example, the add function is defined to take two parameters, x and y, and to perform the addition of these two values. The result of the addition is then stored in a local variable named result and printed using the GF_WRITE function. The add function is then called, with the arguments 1 and 2, which will print the result of 1 + 2, which is 3.
