@@ -52,3 +52,24 @@ GF_INDEX_CHAR("hello", 5);
 // Returns "o".
 ```
 If the specified index is out of range (i.e. less than 0 or greater than or equal to the length of the string), the function will
+## GF_PARSER
+
+The `GF_PARSER` function takes two arguments: a string and an object to be parsed. The string should be either "INT" to parse the object as an integer, or "FLOAT" to parse it as a floating-point number. The function returns the parsed value as a number.
+
+**Syntax:**
+```rust
+GF_PARSER("INT", object)
+GF_PARSER("FLOAT", object)
+```
+**Parameters:**
+
+- `"INT"` or `"FLOAT"`: The type of value to parse the object as.
+- `object`: The object to be parsed.
+
+**Returns:**
+
+- The parsed value as a number.
+
+**Examples:**
+GF_PARSER("INT", "123") // Returns 123
+GF_PARSER("FLOAT", "3.14") // Returns 3.14
