@@ -1,4 +1,3 @@
-# Here is some documentation for the built-in functions in Grund:
 ## GF_WRITE_LN
 The GF_WRITE_INLINE function takes a variable number of arguments, which can be any combination of strings, numbers, booleans, null values, or lists. It prints each argument to the console on the same line, separated by spaces, and then prints a newline character at the end.
 ```rust
