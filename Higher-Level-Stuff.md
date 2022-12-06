@@ -47,3 +47,36 @@ GF_WRITE(numbers[2])  // Print the third element of the list.
 GF_WRITE(numbers[4])  // Print the fifth element of the list.
 ```
 In this example, the numbers list is declared and initialized with five values. The first, third, and fifth elements of the list are then accessed and printed using the GF_WRITE function. In Grund, list indexes start at 0, so the first element of the list is accessed using the index 0, the second element is accessed using the index 1, and so on.
+
+# IF Statements
+In Grund, if statements are used to conditionally execute a block of code based on the truth value of an expression. An if statement consists of the IF keyword, followed by an expression, followed by a block of code. If the expression evaluates to true, the code in the block will be executed. Here is an example of an if statement in Grund:
+```rust
+// This example shows how to use an if statement in Grund.
+
+x = 1
+y = 2
+
+IF x > y:  // If the value of x is greater than the value of y,
+  GF_WRITE("x is greater than y")  // print a message.
+END  // End the if statement.
+```
+In this example, the if statement compares the values of the x and y variables, and if the value of x is greater than the value of y, it prints the message "x is greater than y".
+
+## ELSE and ELSE IF Clauses
+Grund also supports else and else if clauses, which can be used in conjunction with if statements to provide alternative code paths depending on the truth value of different expressions. An else clause is used to specify a block of code that should be executed if the expression in the corresponding if statement evaluates to false. An else if clause is used to specify additional expressions and code blocks that should be tested if the previous expressions have evaluated to false. Here is an example of an if statement with else and else if clauses in Grund:
+```rust 
+// This example shows how to use else and elif clauses in Grund.
+
+x = 1
+y = 2
+z = 3
+
+IF x > y:  // If the value of x is greater than the value of y,
+  GF_WRITE("x is greater than y")  // print a message.
+ELSE IF x > z:  // Otherwise, if the value of x is greater than the value of z,
+  GF_WRITE("x is greater than z")  // print a different message.
+ELSE:  // Otherwise, if none of the previous conditions are true,
+  GF_WRITE("x is not greater than y or z")  // print a third message.
+END  // End the if statement.
+```
+In this example, the if statement compares the values of the x, y, and z variables, and depending on the values of these variables, different messages are printed. If the value of x is greater than the value of y, the message "x is greater than y" is printed. If the value of x is not greater than the value of y, but is greater than the value of z, the message "x is greater than z" is printed. Otherwise, if the value of
