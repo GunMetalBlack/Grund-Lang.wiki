@@ -92,22 +92,26 @@ FUNK fizzbuzz(n):
   IF n % 3 == 0 AND n % 5 == 0:
     GF_WRITE("FizzBuzz")  // print "FizzBuzz".
   // Otherwise, if the value of n is divisible by 3,
-  ELIF n % 3 == 0:
+  END
+  ELSE IF n % 3 == 0:
     GF_WRITE("Fizz")  // print "Fizz".
   // Otherwise, if the value of n is divisible by 5,
-  ELIF n % 5 == 0:
+  END
+  ELSE IF n % 5 == 0:
     GF_WRITE("Buzz")  // print "Buzz".
   // Otherwise, if none of the previous conditions are true,
+  END
   ELSE:
     GF_WRITE(n)  // print the value of n.
   // End the if statement.
+  END
 END  // End the function definition.
 
 // Call the "fizzbuzz" function for the numbers 1 through 100.
 i = 1
 WHILE i <= 100:  // While the value of i is less than or equal to 100,
-  fizzbuzz(i)  // call the "fizzbuzz" function with the argument i.
+  fizzbuzz(i);  // call the "fizzbuzz" function with the argument i.
   i++  // Increment the value of i.
-END  // End the while loop.
+  END
 ```
 This program defines a function named fizzbuzz that takes a single parameter, n, and uses an if statement to determine whether the value of n is divisible by 3, 5, or both, and prints the
