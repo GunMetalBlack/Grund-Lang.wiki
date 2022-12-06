@@ -25,13 +25,13 @@ GF_WRITE(true, [1, 2, 3]);
 ## GF_INPUT
 The GF_WRITE_INPUT function reads a line of text from the console and returns it as a string. If an "INT" or "FLOAT" argument is provided, the function will try to parse the input as a integer or floating-point number, respectively.
 ```rust 
-GF_WRITE_INPUT();
+GF_INPUT();
 // Prompts the user for input and returns the input as a string.
 
-GF_WRITE_INPUT("INT");
+GF_INPUT("INT");
 // Prompts the user for input, tries to parse it as an integer, and returns the integer.
 
-GF_WRITE_INPUT("FLOAT");
+GF_INPUT("FLOAT");
 // Prompts the user for input, tries to parse it as a floating-point number, and returns the number.
 ```
 ## GF_KEY
