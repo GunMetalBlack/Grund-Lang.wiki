@@ -37,7 +37,7 @@ GF_WRITE_INPUT("FLOAT");
 ## GF_KEY
 The GF_GET_KEY function checks if a key has been pressed on the console. If a key has been pressed, it returns the character that was pressed as a string. If no key has been pressed, it returns null.
 ```rust
-GF_GET_KEY();
+GF_KEY();
 // If a key has been pressed, returns the character that was pressed as a string.
 // If no key has been pressed, returns null.
 ```
