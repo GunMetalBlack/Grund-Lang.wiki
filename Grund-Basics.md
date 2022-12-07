@@ -12,6 +12,9 @@ FUNK main():
 END
 ```
 This program defines a `main` function that uses the `GF_WRITE` function to print the string "Hello, World!" to the output. It demonstrates the use of indentation, code blocks, and the `FUNK` keyword to define a function.
+## Variables 
+All variables are pass by value. A normal assignment looks like ``` ID = TYPE ``` and for global variables the ID must start with an ``` _ ```;
+Some examples of this is ``` _x = 3 ``` the underscore describes it being global. Global and local variables can share the same name with out issue as they are internally stored separately.   
 
 ## Data Types
 
