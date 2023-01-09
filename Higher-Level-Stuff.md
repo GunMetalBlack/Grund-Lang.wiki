@@ -116,7 +116,7 @@ WHILE i <= 100:  // While the value of i is less than or equal to 100,
 ```
 This program defines a function named fizzbuzz that takes a single parameter, n, and uses an if statement to determine whether the value of n is divisible by 3, 5, or both, and prints the result.
 
-#Structs
+# Structs
 **A struct is a composite data type that allows you to group together multiple values of different types under a single name. Structs in this language are defined using the STRUK keyword, followed by the name of the struct and a block of code.**
 
 Here is an example of a struct definition:
