@@ -114,4 +114,53 @@ WHILE i <= 100:  // While the value of i is less than or equal to 100,
   i++  // Increment the value of i.
   END
 ```
-This program defines a function named fizzbuzz that takes a single parameter, n, and uses an if statement to determine whether the value of n is divisible by 3, 5, or both, and prints the
+This program defines a function named fizzbuzz that takes a single parameter, n, and uses an if statement to determine whether the value of n is divisible by 3, 5, or both, and prints the result.
+
+##Structs
+**A struct is a composite data type that allows you to group together multiple values of different types under a single name. Structs in this language are defined using the STRUK keyword, followed by the name of the struct and a block of code.**
+
+Here is an example of a struct definition:
+```rust
+STRUK Item:
+  STATIC
+  {
+    p = 10
+  }
+  THIS: snacks = 3;
+  METH Item():
+    
+  END
+END
+```
+This defines a struct called Item with a static field called p, initialized to 10, and an instance field called snacks, initialized to 3. It also defines an instance method called Item without any parameters or body.
+
+The static keyword means that the field or method it is applied to is shared among all instances of the struct, rather than being unique to each instance. This means that if you change the value of a static field on one instance, it will also be changed on all other instances.
+
+The ```THIS:``` keyword is used to define instance fields and methods, which are unique to each instance of the struct.
+
+The ```METH``` keyword is used to define a method within a struct. The method definition includes the method's name, its parameters (if any), and its body.
+
+Creating and Accessing Struct Instances
+To create a new instance of a struct, use the => operator followed by the name of the struct and a block of code. For example:
+
+```rust
+x => Item<>
+```
+This creates a new instance of the Item struct and assigns it to the variable x.
+
+To access a field or method of a struct instance, use the dot notation, with the instance name followed by a . and the field or method name. For example:
+
+```rust
+x.p = 3
+GF_WRITE_LN(x.p)
+```
+This sets the value of the **p** field on the **x** instance to 3, and then prints the value using the ```GF_WRITE_LN``` function.
+
+Using Struct Methods
+To call a method on a struct instance, use the dot notation and the method name, followed by a pair of parentheses and any required arguments. For example:
+```rust
+x.Item()
+```
+This calls the Item method on the x instance with no arguments.
+
+I hope this helps to give you an understanding of how to use structs in this language. Let me know if you have any further questions.
