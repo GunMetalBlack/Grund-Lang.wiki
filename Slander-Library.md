@@ -77,3 +77,5 @@ GF_PARSER("FLOAT", object)
 GF_PARSER("INT", "123") // Returns 123
 GF_PARSER("FLOAT", "3.14") // Returns 3.14
 ```
+# Clear Screen
+Use ```GF_CLS()``` to clear console text! 
