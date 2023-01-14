@@ -108,3 +108,16 @@ length = GF_LENGTH(x)
 GF_WRITE(length) // prints 5
 ```
 This program creates a list "x" with values [1,2,3,4,5], calls the GF_LENGTH function passing the list as an argument and assigns the returned value to a variable named length, and then calls the GF_WRITE function passing the length variable as an argument, it will print 5 as the length of the list.
+
+## GF_CURSOR_MOVE
+This is a Grund program that uses the GF_CURSOR_MOVE and GF_WRITE functions.
+
+1. The program starts by calling the **`GF_CURSOR_MOVE`** function with two integers, 10 and 10, as arguments. This function moves the console cursor to the position (10,10) on the console.
+
+2. The **`GF_WRITE`** function is called with the argument "SUS" . This function will print the string "SUS" on the console at the position where the cursor was moved in step 1.
+
+Here is an example of how to use the GF_CURSOR_MOVE and GF_WRITE functions in a Grund program:
+```rust
+GF_CURSOR_MOVE(10,10);
+GF_WRITE("SUS");
+```
