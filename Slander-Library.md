@@ -79,4 +79,5 @@ GF_PARSER("FLOAT", "3.14") // Returns 3.14
 ```
 # Clear Screen
 Use ```rust
-GF_CLS()``` to clear console text! 
+GF_CLS()
+``` to clear console text! 
