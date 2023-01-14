@@ -1,6 +1,9 @@
 ## Some Background
 _**In my infinite knowledge of programming languages and after 50 minutes of Google searching, I decided to make this master piece. At some point I needed a standard library for Grund, but I'm an idiot. So through many revisions, we came across the very Slander full library. It got this name from the many computer science nerds I know who go, "Dear God, what the hell is that thing?" In any case, I thought it was amusing.**_
-
+## Short note:
+**Every thing here goes by a label. For example GF_ stands for a Grund Function. I will keep a list here for easier navigation.**
+GF: Grund Function
+GL: Grund List Function
 ## GF_WRITE_LN
 The GF_WRITE_INLINE function takes a variable number of arguments, which can be any combination of strings, numbers, Booleans, null values, or lists. It prints each argument to the console on the same line, separated by spaces, and then prints a newline character at the end.
 ```rust
