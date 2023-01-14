@@ -77,7 +77,7 @@ GF_PARSER("FLOAT", object)
 GF_PARSER("INT", "123") // Returns 123
 GF_PARSER("FLOAT", "3.14") // Returns 3.14
 ```
-# Clear Screen
+# GF_CLS
 Finally a Function to clear the console only 4 versions Late!
 ```rust 
 GF_CLS()
