@@ -138,6 +138,7 @@ The static keyword means that the field or method it is applied to is shared amo
 
 The ```THIS:``` keyword is used to define instance fields and methods, which are unique to each instance of the struct.
 
+
 The ```METH``` keyword is used to define a method within a struct. The method definition includes the method's name, its parameters (if any), and its body.
 
 Creating and Accessing Struct Instances
