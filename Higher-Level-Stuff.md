@@ -119,3 +119,31 @@ This program defines a function named fizzbuzz that takes a single parameter, n,
 # Structs
 **A struct is a composite data type that allows you to group together multiple values of different types under a single name. Structs in this language are defined using the ```STRUK``` keyword, followed by the name of the struct and a block of code.**
 
+**Struks** are defined using the ```STRUK``` keyword and a block of code. You can use the ```EXTENDS``` keyword after the Struk name followed by another Struk ID to inherit the parent Struk.
+To create an Instance of a Struct, use the ```variable => Instance keyword<>```.
+You have to call the constructor manually which will always be called after the Struk name. 
+You can then call any members of the structure using dot notation.
+
+***Important***: Statics have to be changed through an instance and are not inherited. YOU HAVE TO PASS the ```self``` keyword as the first argument to the constructor or it will crash.
+
+THE FOLLOWING EXAMPLE IS BELOW:
+```rust
+STRUK slam: //Create a Struk
+  METH slam(self): //Ensure you pass self as the first argument or suffer the consequences of the constructor call 
+    GF_WRITE_LN("Yes")
+  END
+END
+
+
+STRUK Sus EXTENDS slam: // Extending slam will import all of slams values EXEPT STATICS
+  METH Sus():
+  END
+  METH add(self,a,b):
+    GF_WRITE_LN(a + b)
+  END
+END
+
+x => Sus<>; // Create a struk instance 
+x.slam()//Call slam constructor from Sus struk 
+
+```
