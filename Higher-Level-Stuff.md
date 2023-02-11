@@ -124,26 +124,44 @@ To create an Instance of a Struct, use the ```variable => Instance keyword<>```.
 You have to call the constructor manually which will always be called after the Struk name. 
 You can then call any members of the structure using dot notation.
 
-***Important***: Statics have to be changed through an instance and are not inherited. YOU HAVE TO PASS the ```self``` keyword as the first argument to the constructor or it will crash.
+***Important***:YOU HAVE TO PASS the ```self``` keyword as the first argument to the constructor or it will crash.
 
 THE FOLLOWING EXAMPLE IS BELOW:
 ```rust
-STRUK slam: //Create a Struk
-  METH slam(self): //Ensure you pass self as the first argument or suffer the consequences of the constructor call 
-    GF_WRITE_LN("Yes")
+STRUK jack:
+  STATIC:
+    wack = "wack"
+  END
+  METH jack(sus):
   END
 END
 
-
-STRUK Sus EXTENDS slam: // Extending slam will import all of slams values EXEPT STATICS
-  METH Sus():
+STRUK item EXTENDS jack:
+  STATIC:
+    x = 12;
   END
-  METH add(self,a,b):
-    GF_WRITE_LN(a + b)
+  METH item(self, absent):
+    self.Absent = absent;
   END
 END
 
-x => Sus<>; // Create a struk instance 
-x.slam()//Call slam constructor from Sus struk 
-
+STRUK student EXTENDS item:
+  STATIC:
+    y = 1;
+  END
+  METH student(self, name):
+    self.Name = name
+  END
+END
 ```
+In this example, the jack Struk is defined first and contains a static variable wack and a method jack. The item Struk is then defined, extending the jack Struk, and has its own static variable x and a method item. Finally, the student Struk is defined, extending the item Struk, and has its own static variable y and method student.
+
+Once the Struks have been defined, an object x of type student can be created. The values of the static variables and methods can be accessed as follows:
+
+```rust
+x => student<>;
+GF_WRITE_LN(x.wack)
+GF_WRITE_LN(x.x)
+GF_WRITE_LN(x.y)
+```
+In this example, the values of the static variables wack, x, and y are printed to the console.
