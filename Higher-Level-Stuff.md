@@ -124,7 +124,7 @@ To create an Instance of a Struct, use the ```variable => Instance keyword<>```.
 You have to call the constructor manually which will always be called after the Struk name. 
 You can then call any members of the structure using dot notation.
 
-***Important***:YOU HAVE TO PASS the ```self``` keyword as the first argument to the constructor or it will crash.
+***Important***: YOU HAVE TO PASS the ```self``` keyword as the first argument to the constructor or it will crash.
 
 THE FOLLOWING EXAMPLE IS BELOW:
 ```rust
