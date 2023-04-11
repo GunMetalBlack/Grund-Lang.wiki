@@ -135,6 +135,7 @@ x = GF_RANDOM(1,10)
 GF_WRITE_LN(x)
 ```
 ## GL_REMOVE
+Removes a value from a list!
 The `GL_REMOVE` function takes two arguments: a **List** and an _object_, not index. 
 
 **Syntax:**
