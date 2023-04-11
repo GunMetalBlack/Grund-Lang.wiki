@@ -82,6 +82,7 @@ GF_PARSER("FLOAT", "3.14") // Returns 3.14
 ```
 ## GF_CLS
 Finally a Function to clear the console only 4 versions Late!
+Clears Screen.
 ```rust 
 GF_CLS()
 ```
@@ -132,4 +133,22 @@ Here is an example of how to use the GF_RANDOM and GF_WRITE functions in a Grund
 ```rust
 x = GF_RANDOM(1,10)
 GF_WRITE_LN(x)
+```
+## GL_REMOVE
+The `GL_REMOVE` function takes two arguments: a **List** and an _object_ not index to be removed. 
+
+**Syntax:**
+```rust
+GL_REMOVE(list, object)
+```
+**Parameters:**
+- `"LIST"`: The type of value to parse the object as.
+- `OBJECT`: The object to be removed.
+
+
+**Examples:**
+```rust
+x = [1,2,3] // Create List
+GL_REMOVE(x,1) // Removed 1 from list
+GF_WRITE_LN("ITEM: ",x) //Print 
 ```
