@@ -57,6 +57,7 @@ GF_INDEX_CHAR("hello", 5);
 // Returns "o".
 ```
 If the specified index is out of range (i.e. less than 0 or greater than or equal to the length of the string), the function will
+
 ## GF_PARSER
 
 The `GF_PARSER` function takes two arguments: a string and an object to be parsed. The string should be either "INT" to parse the object as an integer, or "FLOAT" to parse it as a floating-point number. The function returns the parsed value as a number.
@@ -120,7 +121,34 @@ GF_WRITE(length) // prints 5
 ```
 This program creates a list "x" with values [1,2,3,4,5], calls the GF_LENGTH function passing the list as an argument and assigns the returned value to a variable named length, and then calls the GF_WRITE function passing the length variable as an argument, it will print 5 as the length of the list.
 
+## GF_CONTAINS
 
+The `GF_CONTAINS` function takes an `object` and an `element` as input and returns a Boolean value indicating whether the specified element is present in the input object.
+
+### Parameters
+
+- `obj` (required): An `object` to be searched for the presence of the specified `element`.
+- `elem` (required): An `object` to be searched for in the `obj`.
+
+### Return Value
+
+The function returns a Boolean value `True` if the specified `element` is found in the input `obj`, and `False` otherwise.
+
+### Example
+```rust
+x = "SUS"
+IF GF_CONTAINS(x, "U"):
+GF_WRITE_LN("WACK")
+END
+```
+In the above example, `x` is a string with the value "SUS". The `GF_CONTAINS` function is called with `x` as its first argument and the string "U" as its second argument. Since `x` contains the substring "U", the `GF_CONTAINS` function returns `True`, and the `GF_WRITE_LN` function is called with the string "WACK" as its argument, which outputs "WACK" to the console. 
+```rust
+y = ["S", "U", "S"]
+IF GF_CONTAINS(y, "U"):
+GF_WRITE_LN("WACK")
+END
+```
+In the above example, `y` is a list with the value `["S", "U", "S"]`. The `GF_CONTAINS` function is called with `y` as its first argument and the string "U" as its second argument. Since `y` contains the element "U", the `GF_CONTAINS` function returns `True`, and the `GF_WRITE_LN` function is called with the string "WACK" as its argument, which outputs "WACK" to the console.
 ## GL_REMOVE
 Removes a value from a list!
 The `GL_REMOVE` function takes two arguments: a **List** and an _object_, not index. 
@@ -157,3 +185,26 @@ In this example, we first initialize an empty list "x". We then call the GL_ADD 
 
 It's worth noting that the function GL_ADD doesn't return any value, it modifies the passed list in place.
 
+## GL_CONTAINS
+
+The `GF_PARSER` function takes two arguments: a string and an object to be parsed. The string should be either "INT" to parse the object as an integer, or "FLOAT" to parse it as a floating-point number. The function returns the parsed value as a number.
+
+**Syntax:**
+```rust
+GF_PARSER("INT", object)
+GF_PARSER("FLOAT", object)
+```
+**Parameters:**
+
+- `"INT"` or `"FLOAT"`: The type of value to parse the object as.
+- `object`: The object to be parsed.
+
+**Returns:**
+
+- The parsed value as a number.
+
+**Examples:**
+```rust
+GF_PARSER("INT", "123") // Returns 123
+GF_PARSER("FLOAT", "3.14") // Returns 3.14
+```
