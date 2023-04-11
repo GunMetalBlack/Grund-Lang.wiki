@@ -121,3 +121,15 @@ Here is an example of how to use the GF_CURSOR_MOVE and GF_WRITE functions in a 
 GF_CURSOR_MOVE(10,10);
 GF_WRITE("SUS");
 ```
+## GF_RANDOM
+This is a Grund program that uses the GF_RANDOM and GF_WRITE functions.
+
+1. The program starts by calling the **`GF_RANDOM`** function with two integers, 1 and 10, as arguments. This function creates a random number between the range.
+
+2. The **`GF_WRITE`** function is called with the argument "x" . This function will print the INT "x" on the console .
+
+Here is an example of how to use the GF_RANDOM and GF_WRITE functions in a Grund program:
+```rust
+x = GF_RANDOM(1,10)
+GF_WRITE_LN(x)
+```
