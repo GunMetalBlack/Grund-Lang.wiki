@@ -135,7 +135,7 @@ x = GF_RANDOM(1,10)
 GF_WRITE_LN(x)
 ```
 ## GL_REMOVE
-The `GL_REMOVE` function takes two arguments: a **List** and an _object_ not index to be removed. 
+The `GL_REMOVE` function takes two arguments: a **List** and an _object_, not index. 
 
 **Syntax:**
 ```rust
