@@ -86,29 +86,6 @@ Clears Screen.
 ```rust 
 GF_CLS()
 ```
-## GL_ADD
-```rust
-x = []  //initialize an empty list
-
-GL_ADD(x, 1) //append the value 1 to the list x
-
-GL_ADD(x, 2) //append the value 2 to the list x
-
-GL_ADD(x, "hello") //append the string "hello" to the list x
-
-GF_WRITE(x) //print the contents of the list x, which should be [1, 2, "hello"]
-```
-In this example, we first initialize an empty list "x". We then call the GL_ADD function twice to append the values 1 and 2 to the list. We also call the GL_ADD function to append the string "hello" to the list. Finally, we use the built-in print function to display the contents of the list, which should be [1, 2, "hello"].
-
-It's worth noting that the function GL_ADD doesn't return any value, it modifies the passed list in place.
-## GF_LENGTH
-Here is an example of how to use the GF_LENGTH function in a Grund program:
-```rust
-x = [1,2,3,4,5]
-length = GF_LENGTH(x)
-GF_WRITE(length) // prints 5
-```
-This program creates a list "x" with values [1,2,3,4,5], calls the GF_LENGTH function passing the list as an argument and assigns the returned value to a variable named length, and then calls the GF_WRITE function passing the length variable as an argument, it will print 5 as the length of the list.
 
 ## GF_CURSOR_MOVE
 This is a Grund program that uses the GF_CURSOR_MOVE and GF_WRITE functions.
@@ -153,3 +130,28 @@ x = [1,2,3] // Create List
 GL_REMOVE(x,1) // Removed 1 from list
 GF_WRITE_LN("ITEM: ",x) //Print 
 ```
+
+## GL_ADD
+```rust
+x = []  //initialize an empty list
+
+GL_ADD(x, 1) //append the value 1 to the list x
+
+GL_ADD(x, 2) //append the value 2 to the list x
+
+GL_ADD(x, "hello") //append the string "hello" to the list x
+
+GF_WRITE(x) //print the contents of the list x, which should be [1, 2, "hello"]
+```
+In this example, we first initialize an empty list "x". We then call the GL_ADD function twice to append the values 1 and 2 to the list. We also call the GL_ADD function to append the string "hello" to the list. Finally, we use the built-in print function to display the contents of the list, which should be [1, 2, "hello"].
+
+It's worth noting that the function GL_ADD doesn't return any value, it modifies the passed list in place.
+## GF_LENGTH
+Here is an example of how to use the GF_LENGTH function in a Grund program:
+```rust
+x = [1,2,3,4,5]
+length = GF_LENGTH(x)
+GF_WRITE(length) // prints 5
+```
+This program creates a list "x" with values [1,2,3,4,5], calls the GF_LENGTH function passing the list as an argument and assigns the returned value to a variable named length, and then calls the GF_WRITE function passing the length variable as an argument, it will print 5 as the length of the list.
+
