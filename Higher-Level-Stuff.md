@@ -73,8 +73,10 @@ z = 3
 
 IF x > y:  // If the value of x is greater than the value of y,
   GF_WRITE("x is greater than y")  // print a message.
+END
 ELSE IF x > z:  // Otherwise, if the value of x is greater than the value of z,
   GF_WRITE("x is greater than z")  // print a different message.
+END
 ELSE:  // Otherwise, if none of the previous conditions are true,
   GF_WRITE("x is not greater than y or z")  // print a third message.
 END  // End the if statement.
