@@ -1,7 +1,7 @@
 
 ## Basic Syntax
 
-Grund uses indentation to denote code blocks, with each level of indentation representing a nested code block. The language uses a colon (`:`) to indicate the start of a code block, and the keyword `END` to indicate the end of a code block.
+ The language uses a colon (`:`) to indicate the start of a code block, and the keyword `END` to indicate the end of a code block. The language can also use the traditional brackets `{` `}`.
 
 Grund also uses a number of keywords to represent language constructs, such as `IF` for `if` statements, `ELSE IF` for `else if` statements, and `FUNK` for function definitions.
 
@@ -13,7 +13,10 @@ END
 ```
 This program defines a `main` function that uses the `GF_WRITE` function to print the string "Hello, World!" to the output. It demonstrates the use of indentation, code blocks, and the `FUNK` keyword to define a function.
 ## Variables 
-All variables are passed by value. A normal assignment looks like ``` ID = TYPE ```, and for global variables, the ID must start with an ``` _ ```. Some examples of this are ``` _x = 3 ``` . The underscore describes it as global. Global and local variables can share the same name without issue, as they are internally stored separately.
+All variables are passed by value. A normal assignment looks like ```var ID = TYPE ```, and for global variables, the ID must start with an ``` _ ```. Some examples of this are ```var  _x = 3 ``` . The underscore describes it as global. Global and local variables can share the same name without issue, as they are internally stored separately.
+### The Var Keyword
+Note: all variable declerations must be prefixed with the `VAR` or `var` keyword after the grund 2.0 update. 
+This was nessesary for possible type decleration down the line.
 
 ## Data Types
 
@@ -23,13 +26,13 @@ Grund supports a range of data types, including integers, floats, strings, boole
 
 Integers are whole numbers, such as `1`, `2`, `3`, etc. Grund uses the `INTEGER` keyword to declare variables of integer type. Here is an example of an integer assignment in Grund:
 ```rust
-x = 1
+var x = 1
 ```
 ### Floats
 Floats are numbers with decimal points, such as 1.0, 2.5, 3.1415, etc. Grund uses the FLOAT keyword to declare variables of float type. Here is an example of a float assignment in Grund:
 
 ```rust
-x = 1.23
+var x = 1.23
 ```
 In this example, the variable x is declared as a float and assigned the value 1.23.
 
@@ -37,7 +40,7 @@ In this example, the variable x is declared as a float and assigned the value 1.
 Strings are sequences of characters, such as "Hello", "World", "foo", etc. Grund uses the STRING keyword to declare variables of string type. Here is an example of a string assignment in Grund:
 
 ```rust
-x = "Hello, World!"
+var x = "Hello, World!"
 ```
 In this example, the variable x is declared as a string and assigned the value "Hello, World!".
 
@@ -45,13 +48,15 @@ In this example, the variable x is declared as a string and assigned the value "
 Booleans are values that represent true or false. Grund uses the BOOL keyword to declare variables of boolean type. Here is an example of a boolean assignment in Grund:
 
 ```rust
-x = true
+var x = true
 ```
 In this example, the variable x is declared as a boolean and assigned the value true.
 
 ### Null
 The NULL type in Grund represents a null or undefined value. Grund uses the NULL keyword to declare variables of null type. Here is an example of a null assignment in Grund:
 
-x = NULL
+```rust
+var x = NULL
+```
 In this example, the variable x is declared as a null type and assigned the value NULL.
 

@@ -5,7 +5,7 @@ In Grund, while loops are defined using the WHILE keyword, followed by a conditi
 ```rust
 // This example shows how to use a while loop to print the numbers from 1 to 10.
 
-i = 1  // Initialize the loop counter.
+var i = 1  // Initialize the loop counter.
 
 WHILE i <= 10:  // The loop will continue as long as i is less than or equal to 10.
   GF_WRITE(i)  // Print the current value of i.
@@ -25,7 +25,7 @@ In Grund, functions are defined using the FUNK keyword, followed by a function n
 // This example shows how to define and call a simple function in Grund.
 
 FUNK add(x, y):  // Define a function named "add" that takes two parameters, x and y.
-  result = x + y  // Perform the addition and store the result in a local variable.
+  var result = x + y  // Perform the addition and store the result in a local variable.
   GF_WRITE(result)  // Print the result.
 END
 add(1, 2)  // Call the "add" function with the arguments 1 and 2.
@@ -34,7 +34,7 @@ add(1, 2)  // Call the "add" function with the arguments 1 and 2.
 In this example, the add function is defined to take two parameters, x and y, and to perform the addition of these two values. The result of the addition is then stored in a local variable named result and printed using the GF_WRITE function. The add function is then called, with the arguments 1 and 2, which will print the result of 1 + 2, which is 3.
 
 # Collections
-Grund supports two types of collections: lists and dictionaries. A list is an ordered collection of values, where each value can be accessed by its position in the list. A dictionary is a collection of key-value pairs, where each value can be accessed by its corresponding key.
+Grund supports two types of collections: lists and dictionaries(Work in progress). A list is an ordered collection of values, where each value can be accessed by its position in the list. A dictionary is a collection of key-value pairs, where each value can be accessed by its corresponding key.
 
 ## Lists
 A list in Grund is declared using the list non-terminal, which is defined as a sequence of expressions enclosed in square brackets. Here is an example of a list declaration and access in Grund:
@@ -47,14 +47,15 @@ GF_WRITE(numbers[2])  // Print the third element of the list.
 GF_WRITE(numbers[4])  // Print the fifth element of the list.
 ```
 In this example, the numbers list is declared and initialized with five values. The first, third, and fifth elements of the list are then accessed and printed using the GF_WRITE function. In Grund, list indexes start at 0, so the first element of the list is accessed using the index 0, the second element is accessed using the index 1, and so on.
+NOTE: 2D list accession does work, but the declearation is scuffed. Forgive my sins.
 
 # IF Statements
 In Grund, if statements are used to conditionally execute a block of code based on the truth value of an expression. An if statement consists of the IF keyword, followed by an expression, followed by a block of code. If the expression evaluates to true, the code in the block will be executed. Here is an example of an if statement in Grund:
 ```rust
 // This example shows how to use an if statement in Grund.
 
-x = 1
-y = 2
+var x = 1
+var y = 2
 
 IF x > y:  // If the value of x is greater than the value of y,
   GF_WRITE("x is greater than y")  // print a message.
@@ -67,9 +68,9 @@ Grund also supports else and else if clauses, which can be used in conjunction w
 ```rust 
 // This example shows how to use else and elif clauses in Grund.
 
-x = 1
-y = 2
-z = 3
+var x = 1
+var y = 2
+var z = 3
 
 IF x > y:  // If the value of x is greater than the value of y,
   GF_WRITE("x is greater than y")  // print a message.
@@ -110,7 +111,7 @@ FUNK fizzbuzz(n):
 END  // End the function definition.
 
 // Call the "fizzbuzz" function for the numbers 1 through 100.
-i = 1
+var i = 1
 WHILE i <= 100:  // While the value of i is less than or equal to 100,
   fizzbuzz(i);  // call the "fizzbuzz" function with the argument i.
   i++  // Increment the value of i.
@@ -119,51 +120,82 @@ WHILE i <= 100:  // While the value of i is less than or equal to 100,
 This program defines a function named fizzbuzz that takes a single parameter, n, and uses an if statement to determine whether the value of n is divisible by 3, 5, or both, and prints the result.
 
 # Structs
-**A struct is a composite data type that allows you to group together multiple values of different types under a single name. Structs in this language are defined using the ```STRUK``` keyword, followed by the name of the struct and a block of code.**
+***Important***: YOU HAVE TO PASS the ```self``` or any other word like ```this``` keyword as the first argument to the constructor or it will crash.
+## Class Definition Syntax
 
-**Struks** are defined using the ```STRUK``` keyword and a block of code. You can use the ```EXTENDS``` keyword after the Struk name followed by another Struk ID to inherit the parent Struk.
-To create an Instance of a Struct, use the ```variable => Instance keyword<>```.
-You have to call the constructor manually which will always be called after the Struk name. 
-You can then call any members of the structure using dot notation.
-
-***Important***: YOU HAVE TO PASS the ```self``` keyword as the first argument to the constructor or it will crash.
-
-THE FOLLOWING EXAMPLE IS BELOW:
+In Grund, you can define custom data types known as classes. Classes encapsulate data for an entity and define methods to operate on that data. Here's the syntax for defining a class in Grund:
+NOTE: CONSTRUCTORS ARE NOT YET PREGENERATED IF LEFT BLANK THUS CAUSING CRASH MY BAD GANG
 ```rust
-STRUK jack:
-  STATIC:
-    wack = "wack"
-  END
-  METH jack(sus):
-  END
-END
+var ClassName => {
+// Define attributes and methods here
+//You MUST HAVE A CONSTRUCTOR HERE!!!
+    FUNK init(self) {
 
-STRUK item EXTENDS jack:
-  STATIC:
-    x = 12;
-  END
-  METH item(self, absent):
-    self.Absent = absent;
-  END
-END
-
-STRUK student EXTENDS item:
-  STATIC:
-    y = 1;
-  END
-  METH student(self, name):
-    self.Name = name
-  END
-END
+    }
+}
 ```
-In this example, the jack Struk is defined first and contains a static variable wack and a method jack. The item Struk is then defined, extending the jack Struk, and has its own static variable x and a method item. Finally, the student Struk is defined, extending the item Struk, and has its own static variable y and method student.
 
-Once the Struks have been defined, an object x of type student can be created. The values of the static variables and methods can be accessed as follows:
+## Attributes
 
+Attributes are the properties or data fields of a class. They define the state of an object. You can declare attributes inside a class definition using normal variable declaration syntax.
+
+Example:
 ```rust
-x => student<>;
-GF_WRITE_LN(x.wack)
-GF_WRITE_LN(x.x)
-GF_WRITE_LN(x.y)
+var MyClass => {
+    var attribute1 = "Some Value"
+    var attribute2 = "Some Value"
+    METH init(self) {
+
+    }
+}
 ```
-In this example, the values of the static variables wack, x, and y are printed to the console.
+## Constructor Method
+
+A constructor method initializes the newly created object. It's called automatically when an object is created. In Grund, the constructor method is named init. You can define the init method inside the class definition.
+***Important***: YOU HAVE TO PASS the ```self``` or any other word like ```this``` keyword as the first argument to the constructor or it will crash. Here's the short and sweet the first argument is equivalent to the ```self``` keyword in other languages, so the first argument of the init function is reserved for reference to the class. This allows you to name the first argument what ever you want I personally use ```self```.
+
+Example:
+```rust
+var MyClass => {
+    // Note self could be named anything like "this"
+    FUNK init(self) { 
+        // Constructor implementation
+    }
+}
+```
+## Instance Methods
+
+Methods are functions that are associated with a class. They define the behavior of the objects of the class. You can define methods inside a class definition using the `METH` or `FUNK` keyword.
+NOTE: For some unholy reason I actually don't know why all methods have to have a reference to ```self``` as the first arguement.
+Example:
+```cs
+var MyClass => {
+    METH init(self,value) {
+        self.attribute = value
+    }
+    METH method(self) {
+       // Accessing the attribute using self
+       var result = self.attribute
+       var _return = result
+    }
+}
+```
+## Creating Objects
+
+Once you've defined a class, you can create objects of that class using the class name followed by parentheses containing any necessary initialization arguments.
+
+Example:
+```rust
+//Remeber the first argument is the taken by the self which is automatically passed when the function is called
+
+var obj = MyClass()  // Creating an object of MyClass
+```
+## Accessing Attributes and Calling Methods
+
+You can access attributes and call methods of an object using the dot notation (.) followed by the attribute or method name.
+
+Example:
+```rust
+obj.attribute  // Accessing attribute
+obj.method()   // Calling method
+```
