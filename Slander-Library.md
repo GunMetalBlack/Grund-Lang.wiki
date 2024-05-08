@@ -1,5 +1,5 @@
 ## Some Background
-_**In my infinite knowledge of programming languages and after 50 minutes of Google searching, I decided to make this master piece. At some point I needed a standard library for Grund, but I'm an idiot. So through many revisions, we came across the very Slander full library. It got this name from the many computer science nerds I know who go, "Dear God, what the hell is that thing?" In any case, I thought it was amusing.**_
+_**In my infinite knowledge of programming languages and after 50 minutes of Google searching, I decided to make this master piece. At some point I needed a standard library for Grund, but I'm an idiot. So through many revisions, we came across the very Slander full library. It got this name from the many computer science nerds I know who go, "What the hell is that thing?" In any case, I thought it was amusing.**_
 ## Short note
 **Every thing here goes by a label. For example GF_ stands for a Grund Function. I will keep a list here for easier navigation.**
 1. GF: Grund Function

@@ -60,3 +60,35 @@ var x = NULL
 ```
 In this example, the variable x is declared as a null type and assigned the value NULL.
 
+# Return Statement
+
+In Grund, the `var _return = value` statement is used within functions to specify a return value without immediately terminating the function's execution. This statement allows the function to continue executing any remaining code after setting the return value.
+
+## Syntax:
+```rust 
+var _return = value
+```
+- var: The keyword used to declare variables in Grund.
+
+- _return: The variable name required to store the return value.
+
+- value: The expression or value that will be returned by the function.
+
+## Usage:
+
+The ```var _return = value``` statement is typically placed within the body of a function to specify the value that the function will return once its execution is complete. Unlike some other programming languages where a return statement immediately exits the function, in Grund, this statement sets the return value but allows the function to continue executing any remaining code before ultimately returning the specified value.
+
+## Example:
+```rust
+FUNK calculate_sum(a, b):
+    var sum = a + b
+    var _return = sum  // Set the return value to the sum
+    // Any code placed here will still execute
+END 
+```
+## Notes:
+
+   -  The var _return = value statement is optional. If it's omitted, the function will implicitly return the functions signiture.
+    
+- This approach allows for more flexibility in function execution, as it enables additional operations or cleanup tasks to be performed before returning a value.
+ - It's important to ensure that the var _return = value statement is placed where it accurately represents the intended return value of the function.
